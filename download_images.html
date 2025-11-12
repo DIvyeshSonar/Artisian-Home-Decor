@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download Website Images</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 20px 0;
+            font-size: 18px;
+            color: white;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+        .status {
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        .success {
+            background-color: #dff0d8;
+            color: #3c763d;
+        }
+        .error {
+            background-color: #f2dede;
+            color: #a94442;
+        }
+        .instructions {
+            background-color: #e7f3fe;
+            border-left: 6px solid #2196F3;
+            padding: 10px 15px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Download Website Images</h1>
+        
+        <div class="instructions">
+            <h3>Instructions:</h3>
+            <ol>
+                <li>Click the button below to download all images as a ZIP file</li>
+                <li>Extract the downloaded ZIP file</li>
+                <li>Copy all folders to your project's <code>assets/images/</code> directory</li>
+            </ol>
+        </div>
+
+        <button id="downloadBtn" class="btn">Download All Images (ZIP)</button>
+        
+        <div id="status" class="status"></div>
+        
+        <h3>Included Images:</h3>
+        <ul>
+            <li>Hero Image (1200x600)</li>
+            <li>6 Category Images (800x800 each)
+                <ul>
+                    <li>Wall Decor</li>
+                    <li>Table Decor</li>
+                    <li>Lighting</li>
+                    <li>Furniture</li>
+                    <li>Textiles</li>
+                    <li>Garden</li>
+                </ul>
+            </li>
+            <li>6 Instagram Images (600x600 each)</li>
+            <li>4 Testimonial User Photos</li>
+            <li>Summer Sale Banner (1200x400)</li>
+        </ul>
+    </div>
+
+    <script>
+        document.getElementById('downloadBtn').addEventListener('click', function() {
+            const status = document.getElementById('status');
+            status.textContent = 'Preparing download...';
+            status.className = 'status';
+            
+            // Create a temporary link to trigger the download
+            const link = document.createElement('a');
+            link.href = 'https://github.com/username/your-repo/raw/main/images.zip'; // Replace with actual download link
+            link.download = 'website-images.zip';
+            
+            // Simulate click to start download
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            
+            status.textContent = 'Download started! Please check your downloads folder.';
+            status.className = 'status success';
+        });
+    </script>
+</body>
+</html>

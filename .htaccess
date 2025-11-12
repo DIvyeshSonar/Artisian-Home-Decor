@@ -1,0 +1,14 @@
+# Enable URL rewriting
+RewriteEngine On
+
+# Allow direct access to files and directories that exist
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Route everything through index.php
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+
+# Set headers for image files
+<FilesMatch "\.(jpg|jpeg|png|gif)$">
+    Header set Cache-Control "max-age=31536000, public"
+</FilesMatch>

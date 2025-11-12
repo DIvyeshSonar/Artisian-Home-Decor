@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Placeholder Images</title>
+    <script>
+        // Function to create a placeholder image
+        function createPlaceholder(width, height, text) {
+            const canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            
+            // Fill background
+            ctx.fillStyle = '#f0f0f0';
+            ctx.fillRect(0, 0, width, height);
+            
+            // Add text
+            ctx.fillStyle = '#999999';
+            ctx.font = '20px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(text || `${width}x${height}`, width/2, height/2);
+            
+            return canvas.toDataURL('image/jpeg', 0.8);
+        }
+        
+        // Create and download all placeholders
+        function createAllPlaceholders() {
+            const placeholders = [
+                { path: 'assets/images/hero-2.jpg', width: 1200, height: 600 },
+                { path: 'assets/images/categories/wall-decor.jpg', width: 400, height: 400 },
+                { path: 'assets/images/categories/table-decor.jpg', width: 400, height: 400 },
+                { path: 'assets/images/categories/lighting.jpg', width: 400, height: 400 },
+                { path: 'assets/images/categories/furniture.jpg', width: 400, height: 400 },
+                { path: 'assets/images/categories/textiles.jpg', width: 400, height: 400 },
+                { path: 'assets/images/categories/garden.jpg', width: 400, height: 400 },
+                { path: 'assets/images/summer-sale.jpg', width: 1200, height: 400 },
+                { path: 'assets/images/testimonials/user1.jpg', width: 150, height: 150 },
+                { path: 'assets/images/testimonials/user2.jpg', width: 150, height: 150 },
+                { path: 'assets/images/testimonials/user3.jpg', width: 150, height: 150 },
+                { path: 'assets/images/testimonials/user4.jpg', width: 150, height: 150 },
+                { path: 'assets/images/instagram/instagram-1.jpg', width: 300, height: 300 },
+                { path: 'assets/images/instagram/instagram-2.jpg', width: 300, height: 300 },
+                { path: 'assets/images/instagram/instagram-3.jpg', width: 300, height: 300 },
+                { path: 'assets/images/instagram/instagram-4.jpg', width: 300, height: 300 },
+                { path: 'assets/images/instagram/instagram-5.jpg', width: 300, height: 300 },
+                { path: 'assets/images/instagram/instagram-6.jpg', width: 300, height: 300 }
+            ];
+            
+            // Create a hidden link for downloading
+            const link = document.createElement('a');
+            link.style.display = 'none';
+            document.body.appendChild(link);
+            
+            // Create and download each placeholder
+            placeholders.forEach((item, index) => {
+                setTimeout(() => {
+                    const imgData = createPlaceholder(item.width, item.height, `${item.width}x${item.height}`);
+                    link.href = imgData;
+                    link.download = item.path.split('/').pop();
+                    link.click();
+                    
+                    // Log the creation
+                    console.log(`Created: ${item.path}`);
+                    
+                    // Show completion message
+                    if (index === placeholders.length - 1) {
+                        alert('All placeholder images have been created and downloaded.\nPlease move them to their respective folders.');
+                    }
+                }, index * 500); // Add delay to prevent browser blocking
+            });
+        }
+    </script>
+</head>
+<body style="font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px;">
+    <h1>Generate Placeholder Images</h1>
+    <p>Click the button below to generate and download all placeholder images.</p>
+    <p>After downloading, please move the images to their respective folders in the <code>assets/images/</code> directory.</p>
+    
+    <button onclick="createAllPlaceholders()" style="padding: 10px 20px; font-size: 16px; cursor: pointer;">
+        Generate Placeholder Images
+    </button>
+    
+    <h2>Files to be created:</h2>
+    <ul>
+        <li>assets/images/hero-2.jpg (1200x600)</li>
+        <li>assets/images/categories/wall-decor.jpg (400x400)</li>
+        <li>assets/images/categories/table-decor.jpg (400x400)</li>
+        <li>assets/images/categories/lighting.jpg (400x400)</li>
+        <li>assets/images/categories/furniture.jpg (400x400)</li>
+        <li>assets/images/categories/textiles.jpg (400x400)</li>
+        <li>assets/images/categories/garden.jpg (400x400)</li>
+        <li>assets/images/summer-sale.jpg (1200x400)</li>
+        <li>assets/images/testimonials/user1.jpg (150x150)</li>
+        <li>assets/images/testimonials/user2.jpg (150x150)</li>
+        <li>assets/images/testimonials/user3.jpg (150x150)</li>
+        <li>assets/images/testimonials/user4.jpg (150x150)</li>
+        <li>assets/images/instagram/instagram-1.jpg (300x300)</li>
+        <li>assets/images/instagram/instagram-2.jpg (300x300)</li>
+        <li>assets/images/instagram/instagram-3.jpg (300x300)</li>
+        <li>assets/images/instagram/instagram-4.jpg (300x300)</li>
+        <li>assets/images/instagram/instagram-5.jpg (300x300)</li>
+        <li>assets/images/instagram/instagram-6.jpg (300x300)</li>
+    </ul>
+</body>
+</html>
