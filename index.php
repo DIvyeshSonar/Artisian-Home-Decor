@@ -359,36 +359,100 @@ require_once 'includes/header.php';
 </section>
 
 
-<!-- Banner Section -->
-<section class="banner-section mb-5">
+<!-- Summer Sale Banner -->
+<section class="summer-sale-banner py-5 my-5 bg-white">
     <div class="container">
-        <div class="banner-wrapper bg-primary text-white rounded-3 overflow-hidden">
+        <div class="bg-white text-dark rounded-4 overflow-hidden shadow-sm border">
             <div class="row g-0 align-items-center">
-                <div class="col-lg-6 p-4 p-lg-5">
-                    <span class="badge bg-white text-primary mb-3">Limited Time Offer</span>
-                    <h2 class="display-5 fw-bold mb-3">Summer Sale Up To 50% Off</h2>
-                    <p class="lead mb-4">Shop our best-selling items at unbeatable prices. Limited time only!</p>
-                    <div class="sale-countdown mb-4">
-                        <div class="countdown-timer" data-end-date="2023-08-31T23:59:59">
-                            <div class="countdown-item">
-                                <span class="days">00</span>
-                                <span class="countdown-label">Days</span>
+                <!-- Main Content -->
+                <div class="col-12 p-4 p-lg-5 text-center">
+                    <div class="mb-4">
+                        <span class="badge bg-primary text-white px-4 py-2 fw-medium mb-3">Limited Time Offer</span>
+                        <h2 class="display-4 fw-bold text-dark mb-3">Summer Clearance Sale</h2>
+                        <div class="display-1 fw-bold text-primary mb-4">Up to 50% Off</div>
+                        <p class="lead mb-4">Transform your home with our exclusive summer collection. Shop now and enjoy massive discounts on premium home decor items!</p>
+                        
+                        <!-- Countdown Timer -->
+                        <div class="sale-countdown bg-light p-4 rounded-3 mb-4 mx-auto" style="max-width: 600px;">
+                            <h4 class="text-uppercase mb-3">Hurry! Sale Ends In:</h4>
+                            <div class="countdown-timer d-flex justify-content-center" data-end-date="2025-12-31T23:59:59">
+                                <div class="countdown-item text-center mx-2">
+                                    <div class="countdown-value bg-primary text-white rounded-3 p-3 mb-2 fw-bold display-6">00</div>
+                                    <span class="countdown-label small text-uppercase fw-bold">Days</span>
+                                </div>
+                                <div class="countdown-item text-center mx-2">
+                                    <div class="countdown-value bg-primary text-white rounded-3 p-3 mb-2 fw-bold display-6">00</div>
+                                    <span class="countdown-label small text-uppercase fw-bold">Hours</span>
+                                </div>
+                                <div class="countdown-item text-center mx-2">
+                                    <div class="countdown-value bg-primary text-white rounded-3 p-3 mb-2 fw-bold display-6">00</div>
+                                    <span class="countdown-label small text-uppercase fw-bold">Mins</span>
+                                </div>
+                                <div class="countdown-item text-center mx-2">
+                                    <div class="countdown-value bg-primary text-white rounded-3 p-3 mb-2 fw-bold display-6">00</div>
+                                    <span class="countdown-label small text-uppercase fw-bold">Secs</span>
+                                </div>
                             </div>
-                            <div class="countdown-item">
-                                <span class="hours">00</span>
-                                <span class="countdown-label">Hours</span>
+                        </div>
+                        
+                        <!-- Featured Categories -->
+                        <div class="row g-4 mb-4">
+                            <div class="col-6 col-md-3">
+                                <div class="p-3 bg-light rounded-3 h-100">
+                                    <i class="fas fa-couch fa-2x text-primary mb-2"></i>
+                                    <h5 class="mb-0">Furniture</h5>
+                                    <p class="small text-muted mb-0">Up to 50% off</p>
+                                </div>
                             </div>
-                            <div class="countdown-item">
-                                <span class="minutes">00</span>
-                                <span class="countdown-label">Mins</span>
+                            <div class="col-6 col-md-3">
+                                <div class="p-3 bg-light rounded-3 h-100">
+                                    <i class="fas fa-lightbulb fa-2x text-primary mb-2"></i>
+                                    <h5 class="mb-0">Lighting</h5>
+                                    <p class="small text-muted mb-0">Up to 40% off</p>
+                                </div>
                             </div>
-                            <div class="countdown-item">
-                                <span class="seconds">00</span>
-                                <span class="countdown-label">Secs</span>
+                            <div class="col-6 col-md-3">
+                                <div class="p-3 bg-light rounded-3 h-100">
+                                    <i class="fas fa-rug fa-2x text-primary mb-2"></i>
+                                    <h5 class="mb-0">Rugs</h5>
+                                    <p class="small text-muted mb-0">Up to 45% off</p>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="p-3 bg-light rounded-3 h-100">
+                                    <i class="fas fa-paint-roller fa-2x text-primary mb-2"></i>
+                                    <h5 class="mb-0">Wall Art</h5>
+                                    <p class="small text-muted mb-0">Up to 35% off</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- CTA Buttons -->
+                        <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+                            <a href="products.php?on_sale=1" class="btn btn-primary btn-lg px-5">
+                                Shop Now <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                            <a href="#featured" class="btn btn-outline-dark btn-lg px-4">
+                                View All Deals
+                            </a>
+                        </div>
+                        
+                        <!-- Benefits -->
+                        <div class="d-flex flex-wrap justify-content-center gap-4 text-muted">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-truck text-success me-2"></i>
+                                <span>Free Shipping Over $50</span>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-undo text-success me-2"></i>
+                                <span>30-Day Returns</span>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-lock text-success me-2"></i>
+                                <span>Secure Checkout</span>
                             </div>
                         </div>
                     </div>
-                    <a href="products.php?on_sale=1" class="btn btn-light btn-lg">Shop Now</a>
                 </div>
             </div>
             
@@ -446,26 +510,63 @@ require_once 'includes/header.php';
 </section>
 
 <!-- Newsletter Section -->
-<section class="newsletter-section bg-dark text-white py-5 mb-5">
+<section class="newsletter-section py-5 bg-gradient-primary text-white">
     <div class="container">
-        <div class="row align-items-center">
-            <div class="col-lg-6 mb-4 mb-lg-0">
-                <h3 class="h2 mb-2">Subscribe to Our Newsletter</h3>
-                <p class="mb-0">Get the latest updates on new products, exclusive offers, and design inspiration.</p>
-            </div>
-            <div class="col-lg-6">
-                <form class="newsletter-form">
-                    <div class="input-group">
-                        <input type="email" class="form-control form-control-lg" placeholder="Enter your email address" required>
-                        <button class="btn btn-primary" type="submit">Subscribe</button>
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <div class="position-relative">
+                    <div class="position-absolute top-0 start-50 translate-middle">
+                        <i class="fas fa-envelope-open-text display-1 text-white-50 opacity-25"></i>
                     </div>
-                    <div class="form-check mt-2">
-                        <input class="form-check-input" type="checkbox" id="newsletterConsent" checked>
-                        <label class="form-check-label small" for="newsletterConsent">
-                            I agree to receive marketing communications from Artisan Home Decor. I can unsubscribe at any time.
-                        </label>
+                    <h2 class="display-5 fw-bold mb-3 position-relative">Stay Updated</h2>
+                    <p class="lead mb-4 position-relative">Subscribe to our newsletter for exclusive offers, new arrivals, and design inspiration</p>
+                    
+                    <div class="card shadow-lg border-0 rounded-3 overflow-hidden">
+                        <div class="card-body p-4 p-md-5">
+                            <form class="newsletter-form needs-validation" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-8">
+                                        <div class="form-floating">
+                                            <input type="email" class="form-control form-control-lg" id="newsletterEmail" placeholder="name@example.com" required>
+                                            <label for="newsletterEmail">Your email address</label>
+                                            <div class="invalid-feedback text-start">Please enter a valid email address.</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 d-grid">
+                                        <button class="btn btn-dark btn-lg h-100" type="submit">
+                                            <span class="d-none d-md-inline">Subscribe</span>
+                                            <i class="fas fa-paper-plane ms-2"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="form-check mt-3 text-start">
+                                    <input class="form-check-input" type="checkbox" id="newsletterTerms" required>
+                                    <label class="form-check-label small" for="newsletterTerms">
+                                        I agree to receive marketing emails in accordance with our <a href="/privacy" class="text-white-50 text-decoration-underline">Privacy Policy</a>
+                                    </label>
+                                    <div class="invalid-feedback">You must agree before subscribing.</div>
+                                </div>
+                            </form>
+                        </div>
                     </div>
-                </form>
+                    
+                    <div class="d-flex justify-content-center gap-4 mt-4">
+                        <div class="text-center">
+                            <div class="h4 mb-1 fw-bold">10K+</div>
+                            <div class="small">Happy Subscribers</div>
+                        </div>
+                        <div class="vr text-white-50"></div>
+                        <div class="text-center">
+                            <div class="h4 mb-1 fw-bold">24/7</div>
+                            <div class="small">Customer Support</div>
+                        </div>
+                        <div class="vr text-white-50 d-none d-md-block"></div>
+                        <div class="text-center d-none d-md-block">
+                            <div class="h4 mb-1 fw-bold">100%</div>
+                            <div class="small">Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -786,34 +887,24 @@ $(document).ready(function($) {
     );
 });
 </script>
-";
 
+<!-- Main JavaScript Initialization -->
 <script>
 $(document).ready(function() {
-    // Initialize tooltips
-    if (typeof bootstrap !== 'undefined' && bootstrap.Tooltip) {
-        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
-        tooltipTriggerList.forEach(function(tooltipTriggerEl) {
-            new bootstrap.Tooltip(tooltipTriggerEl);
-        });
-    }
-
-    // Initialize carousels
+    // Initialize carousels if owlCarousel is loaded
     if (typeof $.fn.owlCarousel === 'function') {
-        $(".owl-carousel").each(function() {
-            $(this).owlCarousel({
-                loop: true,
-                margin: 20,
-                nav: true,
-                dots: false,
-                responsive: {
-                    0: { items: 1 },
-                    576: { items: 2 },
-                    768: { items: 3 },
-                    992: { items: 4 },
-                    1200: { items: 5 }
-                }
-            });
+        $(".owl-carousel").owlCarousel({
+            loop: true,
+            margin: 20,
+            nav: true,
+            dots: false,
+            responsive: {
+                0: { items: 1 },
+                576: { items: 2 },
+                768: { items: 3 },
+                992: { items: 4 },
+                1200: { items: 5 }
+            }
         });
     }
 
@@ -1007,95 +1098,41 @@ $(document).ready(function() {
 </script>
 
 <!-- About Us Section -->
-<section class="about-section py-5 bg-light">
+<section class="about-section py-7 bg-light">
     <div class="container">
         <div class="row align-items-center">
-            <div class="col-lg-6 mb-4 mb-lg-0">
-                <div class="about-image-container position-relative h-100">
-                    <div class="row g-3">
-                        <div class="col-md-8">
-                            <div class="position-relative h-100">
-                                <img src="assets/images/hero-2.jpg" alt="Modern Living Space" class="img-fluid rounded shadow w-100 h-100" style="object-fit: cover; min-height: 300px;">
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="bg-primary text-white p-3 p-lg-4 rounded shadow h-100 d-flex flex-column justify-content-center text-center mb-3">
-                                <h3 class="h2 mb-2">10+ Years</h3>
-                                <p class="lead mb-0">of Excellence</p>
-                            </div>
-                            <div class="position-relative">
-                                <img src="assets/images/hero-3.jpg" alt="Elegant Interior" class="img-fluid rounded shadow w-100" style="height: 140px; object-fit: cover;">
+            <div class="col-lg-6 mb-5 mb-lg-0">
+                <div class="position-relative">
+                    <!-- Main image with floating elements -->
+                    <div class="position-relative rounded-4 overflow-hidden shadow-lg" style="transform: perspective(1000px) rotateY(-5deg);">
+                        <img src="/project/assets/images/about-hero.jpg" alt="Our Workshop" class="img-fluid w-100">
+                        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-20"></div>
+                        
+                        <!-- Floating stats -->
+                        <div class="position-absolute top-0 end-0 m-4">
+                            <div class="bg-white p-3 rounded-4 shadow-sm text-center" style="width: 110px;">
+                                <div class="h4 fw-bold text-primary mb-1">15+</div>
+                                <div class="small text-muted">Years Experience</div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="col-lg-6">
-                <div class="about-content ps-lg-4">
-                    <span class="text-primary fw-bold d-block mb-2">ABOUT OUR COMPANY</span>
-                    <h2 class="display-5 fw-bold mb-4">Crafting Beautiful Homes Since 2013</h2>
-                    <p class="lead mb-4">At Artisan Home Decor, we believe that your home should be a reflection of your unique style and personality. Our journey began with a simple mission: to bring handcrafted, high-quality home decor to discerning customers who appreciate fine craftsmanship.</p>
-                    
-                    <div class="about-feature d-flex align-items-center mb-4 p-3 bg-white rounded shadow-sm">
-                        <div class="feature-icon me-4">
-                            <div class="bg-primary bg-opacity-10 p-3 rounded-circle">
-                                <i class="fas fa-award text-primary fa-2x"></i>
-                            </div>
-                        </div>
-                        <div>
-                            <h5 class="mb-1 fw-bold">Award Winning</h5>
-                            <p class="text-muted small mb-0">Recognized for excellence in home decor</p>
-                        </div>
+            
+            <div class="col-lg-6 ps-lg-5">
+                <h2 class="display-5 fw-bold mb-4">Crafting Beautiful Homes Since 2008</h2>
+                <p class="lead text-muted mb-4">With over 15 years of experience in home decor, we bring you the finest selection of handcrafted pieces that transform houses into homes.</p>
+                <div class="d-flex flex-wrap gap-3 mb-4">
+                    <div class="d-flex align-items-center me-4">
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        <span>100% Satisfaction Guarantee</span>
                     </div>
-                
-                <div class="row g-4 mb-4">
-                    <div class="col-md-6">
-                        <div class="d-flex">
-                            <div class="me-3 text-primary">
-                                <i class="fas fa-check-circle fa-2x"></i>
-                            </div>
-                            <div>
-                                <h5 class="h6 mb-1">Premium Quality</h5>
-                                <p class="small text-muted mb-0">Handpicked materials and expert craftsmanship</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="d-flex">
-                            <div class="me-3 text-primary">
-                                <i class="fas fa-truck fa-2x"></i>
-                            </div>
-                            <div>
-                                <h5 class="h6 mb-1">Fast Shipping</h5>
-                                <p class="small text-muted mb-0">Free shipping on all orders</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="d-flex">
-                            <div class="me-3 text-primary">
-                                <i class="fas fa-headset fa-2x"></i>
-                            </div>
-                            <div>
-                                <h5 class="h6 mb-1">24/7 Support</h5>
-                                <p class="small text-muted mb-0">Dedicated customer service team</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="d-flex">
-                            <div class="me-3 text-primary">
-                                <i class="fas fa-undo-alt fa-2x"></i>
-                            </div>
-                            <div>
-                                <h5 class="h6 mb-1">Easy Returns</h5>
-                                <p class="small text-muted mb-0">30-day return policy</p>
-                            </div>
-                        </div>
+                    <div class="d-flex align-items-center">
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        <span>Free Shipping Over $99</span>
                     </div>
                 </div>
-                
-                <a href="/project/about.php" class="btn btn-primary btn-lg px-4">Learn More About Us</a>
+                <a href="/project/about.php" class="btn btn-primary btn-lg px-4">Our Story</a>
             </div>
         </div>
     </div>

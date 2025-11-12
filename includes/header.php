@@ -58,6 +58,90 @@
     </script>
     
     <style>
+        /* Summer Sale Banner Styles */
+        .summer-sale-banner {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .summer-sale-banner .bg-gradient-primary {
+            background: linear-gradient(135deg, #4a6cf7 0%, #2541b2 100%) !important;
+        }
+        
+        .summer-sale-banner .countdown-timer {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .summer-sale-banner .countdown-item {
+            flex: 1;
+            margin: 0 5px;
+        }
+        
+        .summer-sale-banner .countdown-value {
+            min-width: 50px;
+            display: inline-block;
+            text-align: center;
+        }
+        
+        .summer-sale-banner .countdown-label {
+            display: block;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            opacity: 0.8;
+        }
+        
+        .summer-sale-banner .btn-outline-light:hover {
+            color: var(--bs-primary) !important;
+            background: var(--bs-white) !important;
+        }
+        
+        .summer-sale-banner h2, 
+        .summer-sale-banner h3 {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .summer-sale-banner .benefits i {
+            margin-right: 5px;
+        }
+        
+        @media (max-width: 991.98px) {
+            .summer-sale-banner .display-4 {
+                font-size: 2.5rem;
+            }
+            
+            .summer-sale-banner .btn-lg {
+                padding: 0.5rem 1rem;
+                font-size: 1rem;
+            }
+            
+            .summer-sale-banner .countdown-value {
+                min-width: 40px;
+                font-size: 1.25rem !important;
+                padding: 0.25rem !important;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+            .summer-sale-banner .display-4 {
+                font-size: 2rem;
+            }
+            
+            .summer-sale-banner .lead {
+                font-size: 1rem;
+            }
+            
+            .summer-sale-banner .btn {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+            
+            .summer-sale-banner .d-flex.gap-3 {
+                gap: 10px !important;
+                flex-direction: column;
+            }
+        }
+        
         :root {
             --primary-color: #8B5A2B;
             --secondary-color: #F5F5DC;
@@ -86,10 +170,16 @@
         }
         
         .navbar {
-            padding: 15px 0;
-            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            padding: 5px 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
             background-color: #fff !important;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #f0f0f0;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar.scrolled {
+            padding: 2px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
         }
         
         .navbar-dark .navbar-nav .nav-link {
@@ -405,8 +495,13 @@
     </div>
     
     <!-- Main Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-1">
         <div class="container-fluid px-3 px-md-4">
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
             <!-- Logo -->
             <a class="navbar-brand fw-bold text-primary me-4" href="/project/index.php">
                 <i class="fas fa-home-heart me-2"></i>
@@ -588,24 +683,11 @@
                         <a class="nav-link" href="/project/index.php"><i class="fas fa-home me-1 d-md-none"></i> Home</a>
                     </li>
                     
-                    <!-- Collections -->
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="/project/collections/" id="collectionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            <i class="fas fa-th-large me-1 d-md-none"></i> Collections
+                    <!-- Shop -->
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="#products" id="shopLink">
+                            <i class="fas fa-store me-1 d-md-none"></i> Shop
                         </a>
-                        <ul class="dropdown-menu dropdown-menu-lg-end" aria-labelledby="collectionsDropdown">
-                            <li><a class="dropdown-item fw-bold" href="/project/collections/">All Collections</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="/project/collections/spring-2023.php"><i class="fas fa-leaf me-2"></i> Spring 2023 Collection</a></li>
-                            <li><a class="dropdown-item" href="/project/collections/artisan-series.php"><i class="fas fa-hand-sparkles me-2"></i> Artisan Series</a></li>
-                            <li><a class="dropdown-item" href="/project/collections/eco-friendly.php"><i class="fas fa-leaf me-2"></i> Eco-Friendly Picks</a></li>
-                            <li><a class="dropdown-item" href="/project/collections/luxury.php"><i class="fas fa-gem me-2"></i> Luxury Collection</a></li>
-                            <li><a class="dropdown-item" href="/project/collections/best-sellers.php"><i class="fas fa-crown me-2"></i> Best Sellers</a></li>
-                            <li><a class="dropdown-item" href="/project/collections/limited-edition.php"><i class="fas fa-star me-2"></i> Limited Edition</a></li>
-                            <li><a class="dropdown-item" href="/project/collections/clearance.php"><i class="fas fa-tag me-2 text-danger"></i> Clearance</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="/project/gift-cards.php"><i class="fas fa-gift me-2"></i> Gift Cards</a></li>
-                        </ul>
                     </li>
                     
                     <!-- New Sale Section -->
